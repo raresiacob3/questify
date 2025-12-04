@@ -1,0 +1,214 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: #1f1f1f;
+  color: #f5f5f5;
+}
+
+h1, h2 {
+  margin-top: 0;
+}
+
+.app-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 3rem;
+}
+
+.card {
+  background-color: #262626;
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.45);
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.profile-xp {
+  font-size: 0.95rem;
+  color: #cfcfcf;
+}
+
+.progress-bar {
+  background-color: #3a3a3a;
+  border-radius: 999px;
+  height: 10px;
+  overflow: hidden;
+  margin-top: 0.5rem;
+}
+
+.progress-bar-inner {
+  height: 100%;
+  background: linear-gradient(90deg, #00ff7f, #00d4ff);
+  transition: width 0.3s ease;
+}
+
+.form-row {
+  margin-bottom: 0.75rem;
+}
+
+label {
+  font-size: 0.9rem;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+input[type="text"],
+input[type="number"],
+textarea,
+select {
+  width: 100%;
+  padding: 0.4rem 0.55rem;
+  border-radius: 6px;
+  border: 1px solid #444;
+  background-color: #191919;
+  color: #f5f5f5;
+  font-size: 0.95rem;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 0.4rem 0.9rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+  background: #f97316;
+  color: #111;
+  font-weight: 600;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+button:hover {
+  background: #fb923c;
+  transform: translateY(-1px);
+}
+
+button.secondary {
+  background: #3b82f6;
+  color: #f9fafb;
+}
+
+button.secondary:hover {
+  background: #60a5fa;
+}
+
+button.danger {
+  background: #ef4444;
+  color: #fee2e2;
+}
+
+button.danger:hover {
+  background: #f97373;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.badge.easy {
+  background: rgba(22, 163, 74, 0.15);
+  color: #4ade80;
+}
+
+.badge.medium {
+  background: rgba(234, 179, 8, 0.15);
+  color: #facc15;
+}
+
+.badge.hard {
+  background: rgba(239, 68, 68, 0.15);
+  color: #fca5a5;
+}
+
+.badge.status {
+  margin-left: 0.5rem;
+}
+
+.badge.todo {
+  background: rgba(148, 163, 184, 0.15);
+  color: #e5e7eb;
+}
+
+.badge.inprogress {
+  background: rgba(59, 130, 246, 0.15);
+  color: #bfdbfe;
+}
+
+.badge.done {
+  background: rgba(34, 197, 94, 0.15);
+  color: #bbf7d0;
+}
+
+.quest-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.quest-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 0.25rem;
+  border-bottom: 1px solid #333;
+}
+
+.quest-item:last-child {
+  border-bottom: none;
+}
+
+.quest-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.quest-title {
+  font-weight: 600;
+}
+
+.quest-meta {
+  font-size: 0.8rem;
+  color: #d4d4d4;
+  margin-top: 0.15rem;
+}
+
+.quest-actions {
+  display: flex;
+  gap: 0.35rem;
+  margin-left: 0.75rem;
+}
+
+.filter-row {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.filter-row select,
+.filter-row input[type="text"] {
+  max-width: 220px;
+}
+
+.helper-text {
+  font-size: 0.8rem;
+  color: #a3a3a3;
+  margin-top: 0.25rem;
+}
